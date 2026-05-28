@@ -14,4 +14,4 @@
 
 <p align="center">🤝 Join the <a href="https://join.slack.com/t/calypr/shared_invite/zt-3ck15qub9-h7tb6JTvVwnkKWWK3i8pYA">Slack</a></p>
 
-<p align="center">🏖️ Meet <a href="https://ellrottlab.org#people">the team</a></p>
+<p align="center">🏖️ Meet the <a href="https://ellrottlab.org#people">Team</a></p>
