@@ -3,6 +3,8 @@
     <picture>
         <img width="200" alt="CALYPR" src="https://calypr.org/assets/logo.png">
     </picture>
+    <br />
+    CALYPR
   </a>
 </h1>
 
